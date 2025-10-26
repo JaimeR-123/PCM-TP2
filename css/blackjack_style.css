@@ -1,0 +1,60 @@
+body {
+  background: url("/img/blackjack-table-top-view.jpg") center/cover fixed
+    no-repeat;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+}
+
+.card-slot {
+  height: 180px;
+  width: auto;
+}
+
+.card-image {
+  height: 180px;
+  width: auto;
+}
+
+.text-bg {
+  background: rgba(255, 255, 255, 0.589);
+  display: block;
+  width: max-content; /* ← ALTERNATIVA */
+  margin: 6px auto 0 auto;
+  padding: 4px 8px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.win-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.9);
+  color: white;
+  padding: 30px 50px;
+  border-radius: 15px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  z-index: 1000;
+  text-align: center;
+  border: 3px solid gold;
+  box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+}
+
+.win-popup.win {
+  color: #4caf50;
+  border-color: #4caf50;
+}
+
+.win-popup.lose {
+  color: #f44336;
+  border-color: #f44336;
+}
+
+.win-popup.bust {
+  color: #ff9800;
+  border-color: #ff9800;
+}
